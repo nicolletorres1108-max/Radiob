@@ -1,0 +1,11 @@
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\bin\Debug\Radiobotones.exe.config
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\bin\Debug\Radiobotones.exe
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\bin\Debug\Radiobotones.pdb
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\obj\Debug\Radiobotones.csproj.AssemblyReference.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\obj\Debug\Radiobotones.Form1.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\obj\Debug\Radiobotones.Properties.Resources.resources
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\obj\Debug\Radiobotones.csproj.GenerateResource.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\obj\Debug\Radiobotones.csproj.CoreCompileInputs.cache
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\obj\Debug\Radiobotones.exe
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\obj\Debug\Radiobotones.pdb
+C:\Users\anahi\OneDrive\Desktop\Tareas\Radiobotones\Radiobotones\obj\Debug\Radiobotones.calculonotas.resources
